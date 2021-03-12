@@ -9,7 +9,7 @@ Syntax:
 Examples:
 ```
 <* if (user.permission & page.permission) == 0 *>
-You don't have a permission to visit the page
+  You don't have a permission to visit the page
 <* endif *>
 ```
 
